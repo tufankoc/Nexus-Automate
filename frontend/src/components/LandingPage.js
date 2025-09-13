@@ -389,8 +389,8 @@ const LandingPage = () => {
       <section id="faq" className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Frequently Asked Questions</h2>
-            <p className="text-xl text-gray-600">Everything you need to know about our automation solutions</p>
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Sıkça Sorulan Sorular</h2>
+            <p className="text-xl text-gray-600">Otomasyon çözümlerimiz hakkında bilmeniz gereken her şey</p>
           </div>
           <Accordion type="single" collapsible className="space-y-4">
             {mockData.faqData.map((faq, index) => (
