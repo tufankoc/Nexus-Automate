@@ -145,14 +145,14 @@ const LandingPage = () => {
               <span className="text-2xl font-bold text-gray-900">Nexus Automate</span>
             </div>
             <nav className="hidden md:flex space-x-8">
-              <a href="#solutions" className="text-gray-600 hover:text-gray-900 transition-colors">Solutions</a>
-              <a href="#testimonials" className="text-gray-600 hover:text-gray-900 transition-colors">Success Stories</a>
-              <a href="#roi" className="text-gray-600 hover:text-gray-900 transition-colors">ROI Calculator</a>
-              <a href="#faq" className="text-gray-600 hover:text-gray-900 transition-colors">FAQ</a>
+              <a href="#solutions" className="text-gray-600 hover:text-gray-900 transition-colors">Çözümler</a>
+              <a href="#testimonials" className="text-gray-600 hover:text-gray-900 transition-colors">Başarı Hikayeleri</a>
+              <a href="#roi" className="text-gray-600 hover:text-gray-900 transition-colors">ROI Hesaplayıcı</a>
+              <a href="#faq" className="text-gray-600 hover:text-gray-900 transition-colors">SSS</a>
             </nav>
             <div className="flex items-center space-x-4">
-              <Button variant="ghost" className="hidden sm:inline-flex">Sign In</Button>
-              <Button className="bg-teal-600 hover:bg-teal-700">Get Started</Button>
+              <Button variant="ghost" className="hidden sm:inline-flex">Giriş Yap</Button>
+              <Button className="bg-teal-600 hover:bg-teal-700">Başlayın</Button>
             </div>
           </div>
         </div>
