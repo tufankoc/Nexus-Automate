@@ -322,36 +322,36 @@ const LandingPage = () => {
               <div className="space-y-6">
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Number of Employees on Task
+                    Görevdeki Çalışan Sayısı
                   </label>
                   <input
                     type="number"
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent"
-                    placeholder="e.g., 5"
+                    placeholder="örn. 5"
                     value={roiData.employees}
                     onChange={(e) => setRoiData({...roiData, employees: e.target.value})}
                   />
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Hours Spent Per Week
+                    Haftalık Harcanan Saat
                   </label>
                   <input
                     type="number"
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent"
-                    placeholder="e.g., 20"
+                    placeholder="örn. 20"
                     value={roiData.hours}
                     onChange={(e) => setRoiData({...roiData, hours: e.target.value})}
                   />
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-gray-700 mb-2">
-                    Average Hourly Rate ($)
+                    Ortalama Saatlik Ücret (₺)
                   </label>
                   <input
                     type="number"
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent"
-                    placeholder="e.g., 25"
+                    placeholder="örn. 250"
                     value={roiData.hourlyRate}
                     onChange={(e) => setRoiData({...roiData, hourlyRate: e.target.value})}
                   />
@@ -362,7 +362,7 @@ const LandingPage = () => {
                   size="lg"
                 >
                   <BarChart3 className="w-5 h-5 mr-2" />
-                  Calculate Savings
+                  Tasarruf Hesapla
                 </Button>
               </div>
               <div className="flex items-center justify-center">
