@@ -165,28 +165,28 @@ const LandingPage = () => {
             <div>
               <Badge className="mb-6 bg-teal-50 text-teal-700 border-teal-200 hover:bg-teal-100">
                 <Zap className="w-3 h-3 mr-1" />
-                Trusted by 500+ Businesses
+                500+ İşletmenin Güveni
               </Badge>
               <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
-                Focus on Growth, Not Repetitive Tasks
+                Büyümeye Odaklanın, Tekrarlayan İşlerle Uğraşmayın
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Increase your efficiency by up to 40% by automating your finance, HR, and marketing processes. 
-                Transform your business operations with intelligent automation.
+                Finans, İK ve pazarlama süreçlerinizi otomatikleştirerek verimliliğinizi %40'a kadar artırın. 
+                Akıllı otomasyon ile iş operasyonlarınızı dönüştürün.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
                 <Button size="lg" className="bg-teal-600 hover:bg-teal-700 text-lg px-8 py-4">
                   <Play className="w-5 h-5 mr-2" />
-                  Explore Free Demo
+                  Ücretsiz Demo Keşfedin
                 </Button>
                 <Button size="lg" variant="outline" className="text-lg px-8 py-4 border-2 border-gray-300 hover:border-gray-400">
-                  Get Price Quote
+                  Fiyat Teklifi Alın
                   <ArrowRight className="w-5 h-5 ml-2" />
                 </Button>
               </div>
               <div className="flex items-center text-sm text-gray-500">
                 <Shield className="w-4 h-4 mr-2" />
-                Enterprise-grade security • No setup fees • 30-day free trial
+                Kurumsal düzeyde güvenlik • Kurulum ücreti yok • 30 günlük ücretsiz deneme
               </div>
             </div>
             <div className="relative">
