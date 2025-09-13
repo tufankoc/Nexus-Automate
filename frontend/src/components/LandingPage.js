@@ -234,10 +234,10 @@ const LandingPage = () => {
       <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">How It Works?</h2>
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Nasıl Çalışır?</h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              We identify common business challenges and provide intelligent automation solutions 
-              that eliminate inefficiencies and drive growth.
+              Yaygın iş zorluklarını tespit ediyor ve verimsizlikleri ortadan kaldırıp büyümeyi 
+              destekleyen akıllı otomasyon çözümleri sunuyoruz.
             </p>
           </div>
           <div className="grid md:grid-cols-3 gap-8">
