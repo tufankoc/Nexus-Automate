@@ -1,124 +1,124 @@
-// Mock data for Nexus Automate landing page
+// Nexus Automate açılış sayfası için mock data
 
 export const mockData = {
   company: {
     name: "Nexus Automate",
-    tagline: "Focus on Growth, Not Repetitive Tasks",
-    description: "Increase your efficiency by up to 40% by automating your finance, HR, and marketing processes."
+    tagline: "Büyümeye Odaklanın, Tekrarlayan İşlerle Uğraşmayın",
+    description: "Finans, İK ve pazarlama süreçlerinizi otomatikleştirerek verimliliğinizi %40'a kadar artırın."
   },
   
   trustedByCompanies: [
-    { name: "Innovate Corp", logo: "IC" },
-    { name: "Quantum Logistics", logo: "QL" },
-    { name: "Apex Financial", logo: "AF" },
-    { name: "Dynamic Solutions", logo: "DS" },
-    { name: "Nexus Systems", logo: "NS" }
+    { name: "Yenilik Şirketi", logo: "YŞ" },
+    { name: "Kuantum Lojistik", logo: "KL" },
+    { name: "Zirve Finans", logo: "ZF" },
+    { name: "Dinamik Çözümler", logo: "DÇ" },
+    { name: "Nexus Sistemler", logo: "NS" }
   ],
 
   problems: [
     {
-      title: "Time-Consuming Manual Data Entry",
-      description: "Eliminate hours of repetitive data entry with intelligent automation that processes information 10x faster than manual methods.",
+      title: "Zaman Alıcı Manuel Veri Girişi",
+      description: "Bilgiyi manuel yöntemlerden 10 kat daha hızlı işleyen akıllı otomasyon ile saatlerce süren tekrarlayan veri girişini ortadan kaldırın.",
       icon: "Clock"
     },
     {
-      title: "Inefficient Marketing Campaigns",
-      description: "Automate lead nurturing, email sequences, and social media posting to increase conversion rates by up to 35%.",
+      title: "Verimsiz Pazarlama Kampanyaları",
+      description: "Müşteri adayı beslemesi, e-posta dizileri ve sosyal medya paylaşımlarını otomatikleştirerek dönüşüm oranlarını %35'e kadar artırın.",
       icon: "TrendingUp"
     },
     {
-      title: "Financial Reporting Errors",
-      description: "Reduce human errors in financial reporting to near zero with automated data validation and reconciliation.",
+      title: "Finansal Raporlama Hataları",
+      description: "Otomatik veri doğrulama ve mutabakat ile finansal raporlamadaki insan hatalarını sıfıra yakın seviyeye indirin.",
       icon: "AlertCircle"
     }
   ],
 
   automationServices: [
     {
-      title: "Finance Automation",
-      description: "Streamline invoicing, expense reports, and financial reconciliation",
-      features: ["Automated invoicing", "Expense tracking", "Financial reporting", "Budget monitoring"],
+      title: "Finans Otomasyonu",
+      description: "Faturalandırma, gider raporları ve finansal mutabakatı kolaylaştırın",
+      features: ["Otomatik faturalandırma", "Gider takibi", "Finansal raporlama", "Bütçe izleme"],
       icon: "DollarSign"
     },
     {
-      title: "HR & Onboarding",
-      description: "Simplify employee paperwork, scheduling, and onboarding processes",
-      features: ["Digital onboarding", "Schedule automation", "Document management", "Performance tracking"],
+      title: "İK ve İşe Alım",
+      description: "Çalışan evrak işleri, programlama ve işe alım süreçlerini basitleştirin",
+      features: ["Dijital işe alım", "Program otomasyonu", "Belge yönetimi", "Performans takibi"],
       icon: "Users"
     },
     {
-      title: "Marketing & Sales",
-      description: "Automate lead nurturing, social media, and customer communication",
-      features: ["Lead scoring", "Email campaigns", "Social media posting", "CRM integration"],
+      title: "Pazarlama ve Satış",
+      description: "Müşteri adayı beslemesi, sosyal medya ve müşteri iletişimini otomatikleştirin",
+      features: ["Müşteri adayı puanlama", "E-posta kampanyaları", "Sosyal medya paylaşımı", "CRM entegrasyonu"],
       icon: "Megaphone"
     },
     {
-      title: "Operations & Workflows",
-      description: "Optimize data entry, task management, and operational processes",
-      features: ["Workflow automation", "Data processing", "Task scheduling", "Quality control"],
+      title: "Operasyonlar ve İş Akışları",
+      description: "Veri girişi, görev yönetimi ve operasyonel süreçleri optimize edin",
+      features: ["İş akışı otomasyonu", "Veri işleme", "Görev programlama", "Kalite kontrol"],
       icon: "Settings"
     }
   ],
 
   testimonials: [
     {
-      name: "Sarah Mitchell",
-      role: "CFO at TechFlow Solutions",
-      company: "TechFlow Solutions",
-      quote: "Nexus Automate transformed our financial processes. We've saved 30 hours per week and reduced reporting errors by 95%.",
+      name: "Ayşe Demir",
+      role: "TechFlow Çözümleri CFO",
+      company: "TechFlow Çözümleri",
+      quote: "Nexus Automate finansal süreçlerimizi dönüştürdü. Haftada 30 saat tasarruf ettik ve raporlama hatalarını %95 azalttık.",
       metrics: {
-        savings: "30% Cost Savings",
-        time: "30 Hours Saved Weekly",
-        accuracy: "95% Error Reduction"
+        savings: "%30 Maliyet Tasarrufu",
+        time: "Haftada 30 Saat Tasarruf",
+        accuracy: "%95 Hata Azalması"
       },
-      logo: "TS"
+      logo: "TC"
     },
     {
-      name: "Michael Rodriguez",
-      role: "Operations Director at GlobalTech",
+      name: "Mehmet Özkan",
+      role: "GlobalTech Operasyon Direktörü",
       company: "GlobalTech",
-      quote: "The automation solutions are incredible. Our team now focuses on strategic work instead of repetitive tasks.",
+      quote: "Otomasyon çözümleri inanılmaz. Ekibimiz artık tekrarlayan işler yerine stratejik çalışmalara odaklanıyor.",
       metrics: {
-        savings: "40% Efficiency Gain",
-        time: "50 Hours Saved Monthly",
-        accuracy: "99% Process Accuracy"
+        savings: "%40 Verimlilik Artışı",
+        time: "Ayda 50 Saat Tasarruf",
+        accuracy: "%99 Süreç Doğruluğu"
       },
       logo: "GT"
     },
     {
-      name: "Jennifer Chen",
-      role: "Marketing Director at InnovateNow",
-      company: "InnovateNow",
-      quote: "Our marketing campaigns are now fully automated and performing 60% better than our previous manual approach.",
+      name: "Zeynep Yılmaz",
+      role: "YeniBir Pazarlama Direktörü",
+      company: "YeniBir",
+      quote: "Pazarlama kampanyalarımız artık tamamen otomatik ve önceki manuel yaklaşımımızdan %60 daha iyi performans gösteriyor.",
       metrics: {
-        savings: "25% Cost Reduction",
-        time: "40 Hours Saved Weekly",
-        accuracy: "60% Better Performance"
+        savings: "%25 Maliyet Azalması",
+        time: "Haftada 40 Saat Tasarruf",
+        accuracy: "%60 Daha İyi Performans"
       },
-      logo: "IN"
+      logo: "YB"
     }
   ],
 
   faqData: [
     {
-      question: "How long does integration take?",
-      answer: "Most implementations are completed within 2-4 weeks, depending on the complexity of your existing systems. Our team provides full support throughout the process."
+      question: "Entegrasyon ne kadar sürer?",
+      answer: "Çoğu uygulama, mevcut sistemlerinizin karmaşıklığına bağlı olarak 2-4 hafta içinde tamamlanır. Ekibimiz süreç boyunca tam destek sağlar."
     },
     {
-      question: "How do you ensure data security?",
-      answer: "We use enterprise-grade encryption, SOC 2 compliance, and follow industry best practices. All data is encrypted end-to-end and stored in secure, certified data centers."
+      question: "Veri güvenliğini nasıl sağlıyorsunuz?",
+      answer: "Kurumsal düzeyde şifreleme, SOC 2 uyumluluğu kullanıyor ve sektör en iyi uygulamalarını takip ediyoruz. Tüm veriler uçtan uca şifrelenir ve güvenli, sertifikalı veri merkezlerinde saklanır."
     },
     {
-      question: "What is your pricing model?",
-      answer: "Our pricing is based on the number of automated processes and users. We offer flexible monthly and annual plans with a free consultation to determine the best fit for your business."
+      question: "Fiyatlandırma modeliniz nedir?",
+      answer: "Fiyatlandırmamız otomatikleştirilen süreç sayısı ve kullanıcı sayısına dayanır. İşletmeniz için en uygun olanı belirlemek üzere ücretsiz danışmanlık ile esnek aylık ve yıllık planlar sunuyoruz."
     },
     {
-      question: "Do you provide training and support?",
-      answer: "Yes, we provide comprehensive training for your team, detailed documentation, and ongoing support. Our customer success team is available to help you maximize your automation ROI."
+      question: "Eğitim ve destek sağlıyor musunuz?",
+      answer: "Evet, ekibiniz için kapsamlı eğitim, detaylı dokümantasyon ve sürekli destek sağlıyoruz. Müşteri başarı ekibimiz otomasyon ROI'nizi maksimize etmenizde yardımcı olmak için hazır."
     },
     {
-      question: "Can you integrate with our existing software?",
-      answer: "Absolutely! We have pre-built integrations with popular business tools like Salesforce, QuickBooks, Slack, and many others. Custom integrations are also available."
+      question: "Mevcut yazılımlarımızla entegre olabilir misiniz?",
+      answer: "Kesinlikle! Salesforce, QuickBooks, Slack gibi popüler iş araçlarıyla önceden oluşturulmuş entegrasyonlarımız var. Özel entegrasyonlar da mevcuttur."
     }
   ]
 };
