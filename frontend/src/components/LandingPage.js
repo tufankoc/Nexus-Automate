@@ -263,8 +263,8 @@ const LandingPage = () => {
                   <div className="w-20 h-20 bg-white bg-opacity-20 backdrop-blur-sm rounded-full flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform">
                     <Play className="w-8 h-8 text-white ml-1" />
                   </div>
-                  <h3 className="text-white text-xl font-semibold mb-2">2-Minute Demo</h3>
-                  <p className="text-gray-200">See how we automate your business processes</p>
+                  <h3 className="text-white text-xl font-semibold mb-2">2 Dakikalık Demo</h3>
+                  <p className="text-gray-200">İş süreçlerinizi nasıl otomatikleştirdiğimizi görün</p>
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-r from-blue-600/20 to-teal-600/20"></div>
               </div>
