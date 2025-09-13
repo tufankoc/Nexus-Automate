@@ -369,14 +369,14 @@ const LandingPage = () => {
                 {calculatedSavings ? (
                   <div className="text-center p-8 bg-gradient-to-br from-teal-50 to-green-50 rounded-xl border-2 border-teal-200">
                     <Target className="w-12 h-12 text-teal-600 mx-auto mb-4" />
-                    <h3 className="text-2xl font-bold text-gray-900 mb-2">Potential Annual Savings</h3>
-                    <p className="text-4xl font-bold text-teal-600 mb-2">${calculatedSavings.toLocaleString()}</p>
-                    <p className="text-sm text-gray-600">Based on 70% automation efficiency</p>
+                    <h3 className="text-2xl font-bold text-gray-900 mb-2">Potansiyel Yıllık Tasarruf</h3>
+                    <p className="text-4xl font-bold text-teal-600 mb-2">₺{calculatedSavings.toLocaleString()}</p>
+                    <p className="text-sm text-gray-600">%70 otomasyon verimliliğine dayalı</p>
                   </div>
                 ) : (
                   <div className="text-center text-gray-500">
                     <BarChart3 className="w-16 h-16 mx-auto mb-4 opacity-50" />
-                    <p>Fill in the details to see your potential savings</p>
+                    <p>Potansiyel tasarruflarınızı görmek için detayları doldurun</p>
                   </div>
                 )}
               </div>
