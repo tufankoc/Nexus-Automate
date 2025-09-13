@@ -252,8 +252,8 @@ const LandingPage = () => {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">See Automation in Action</h2>
-            <p className="text-xl text-gray-600">Watch how our platform transforms complex workflows into simple, automated processes</p>
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">Otomasyonu Eylemde Görün</h2>
+            <p className="text-xl text-gray-600">Platformumuzun karmaşık iş akışlarını basit, otomatik süreçlere nasıl dönüştürdüğünü izleyin</p>
           </div>
           <div className="max-w-4xl mx-auto">
             <div className="relative bg-gradient-to-br from-gray-900 to-gray-700 rounded-2xl overflow-hidden shadow-2xl cursor-pointer group">
