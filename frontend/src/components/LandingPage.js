@@ -442,35 +442,35 @@ const LandingPage = () => {
                 <span className="text-2xl font-bold">Nexus Automate</span>
               </div>
               <p className="text-gray-400 mb-6 max-w-md">
-                Empowering businesses with intelligent automation solutions that drive growth, 
-                efficiency, and success in the digital age.
+                Dijital çağda büyüme, verimlilik ve başarıyı destekleyen akıllı otomasyon 
+                çözümleriyle işletmeleri güçlendiriyoruz.
               </p>
               <div className="flex items-center text-sm text-gray-400">
                 <Shield className="w-4 h-4 mr-2" />
-                SOC 2 Compliant • End-to-end Encryption
+                SOC 2 Uyumlu • Uçtan Uca Şifreleme
               </div>
             </div>
             <div>
-              <h3 className="font-semibold mb-4">Solutions</h3>
+              <h3 className="font-semibold mb-4">Çözümler</h3>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="#" className="hover:text-white transition-colors">Finance Automation</a></li>
-                <li><a href="#" className="hover:text-white transition-colors">HR & Onboarding</a></li>
-                <li><a href="#" className="hover:text-white transition-colors">Marketing & Sales</a></li>
-                <li><a href="#" className="hover:text-white transition-colors">Operations</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">Finans Otomasyonu</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">İK ve İşe Alım</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">Pazarlama ve Satış</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">Operasyonlar</a></li>
               </ul>
             </div>
             <div>
-              <h3 className="font-semibold mb-4">Company</h3>
+              <h3 className="font-semibold mb-4">Şirket</h3>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="#" className="hover:text-white transition-colors">About Us</a></li>
-                <li><a href="#" className="hover:text-white transition-colors">Contact</a></li>
-                <li><a href="#" className="hover:text-white transition-colors">Support</a></li>
-                <li><a href="#" className="hover:text-white transition-colors">Privacy</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">Hakkımızda</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">İletişim</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">Destek</a></li>
+                <li><a href="#" className="hover:text-white transition-colors">Gizlilik</a></li>
               </ul>
             </div>
           </div>
           <div className="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Nexus Automate. All rights reserved.</p>
+            <p>&copy; 2024 Nexus Automate. Tüm hakları saklıdır.</p>
           </div>
         </div>
       </footer>
