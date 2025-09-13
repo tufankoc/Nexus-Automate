@@ -193,19 +193,19 @@ const LandingPage = () => {
               <div className="bg-white rounded-2xl shadow-2xl p-8 relative z-10">
                 <div className="space-y-4">
                   <div className="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
-                    <span className="text-sm text-gray-600">Manual Task Processing</span>
-                    <span className="text-red-600 font-semibold">8 hours</span>
+                    <span className="text-sm text-gray-600">Manuel Görev İşleme</span>
+                    <span className="text-red-600 font-semibold">8 saat</span>
                   </div>
                   <div className="flex items-center justify-center py-2">
                     <ArrowRight className="w-6 h-6 text-teal-600" />
                   </div>
                   <div className="flex items-center justify-between p-4 bg-teal-50 rounded-lg">
-                    <span className="text-sm text-gray-600">Automated Processing</span>
-                    <span className="text-teal-600 font-semibold">45 minutes</span>
+                    <span className="text-sm text-gray-600">Otomatik İşleme</span>
+                    <span className="text-teal-600 font-semibold">45 dakika</span>
                   </div>
                 </div>
                 <div className="mt-6 text-center">
-                  <span className="text-2xl font-bold text-teal-600">85% Time Saved</span>
+                  <span className="text-2xl font-bold text-teal-600">%85 Zaman Tasarrufu</span>
                 </div>
               </div>
               <div className="absolute -top-4 -right-4 w-24 h-24 bg-teal-200 rounded-full opacity-20"></div>
